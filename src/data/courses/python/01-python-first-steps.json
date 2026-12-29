@@ -1,0 +1,116 @@
+{
+  "id": "python-first-steps",
+  "courseId": "python",
+  "order": 1,
+  "title": "Hello Python, Variables & Print",
+  "shortTitle": "Python First Steps",
+  "duration": "6 min read",
+  "summary": "Write clean, readable Python code using print(), variables, and simple arithmetic right in your browser.",
+  "explanation": [
+    "Python is loved by beginners because it reads almost like everyday English. There are no curly braces or semicolons required at the end of each line.",
+    "To display something on screen, call print(...) with your message inside quotes. To remember data, pick a clear variable name and use = to assign a value.",
+    "Python runs right inside CodeXSkill using Pyodide—a real Python interpreter running safely inside your web browser."
+  ],
+  "keyPoints": [
+    { "term": "print()", "detail": "Displays text, numbers, or variable values in the output box." },
+    { "term": "Variables", "detail": "Create one simply by writing name = \"Sam\" or age = 19." },
+    { "term": "f-strings", "detail": "Put f before quotes to insert variables: print(f\"Hi {name}\")." },
+    { "term": "# Comments", "detail": "Lines starting with # are ignored by Python and help explain your code." }
+  ],
+  "analogy": {
+    "title": "Writing a Clean Recipe Card",
+    "story": "If other programming languages feel like formal legal contracts, Python reads like a tidy recipe card: one instruction per line, clear words, minimal punctuation. The computer reads your card from top to bottom and follows each step in order."
+  },
+  "codeExample": {
+    "filename": "hello.py",
+    "language": "python",
+    "code": "# Save a name and a number in variables\nname = \"Aarav\"\ndays = 5\n\n# Display a greeting using an f-string\nprint(f\"Hello, {name}!\")\nprint(f\"You have practiced for {days} days in a row.\")\nprint(\"Next milestone:\", days + 2, \"days\")",
+    "lineNotes": [
+      { "lines": "Lines 2–3", "note": "Python automatically notices name is text and days is a whole number." },
+      { "lines": "Line 6", "note": "The f before the quote tells Python to swap {name} with 'Aarav'." },
+      { "lines": "Line 8", "note": "Commas inside print() join multiple pieces with spaces automatically." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "Three friendly lines appear in the output console.",
+    "previewType": "python",
+    "previewText": "Hello, Aarav!\nYou have practiced for 5 days in a row.\nNext milestone: 7 days"
+  },
+  "commonMistakes": [
+    {
+      "title": "Forgetting the f before an f-string",
+      "wrong": "print(\"Hello, {name}!\")",
+      "right": "print(f\"Hello, {name}!\")",
+      "why": "Without the leading f, Python prints the curly braces literally instead of the variable's value."
+    },
+    {
+      "title": "Capitalizing Print",
+      "wrong": "Print(\"Hi\")",
+      "right": "print(\"Hi\")",
+      "why": "Python is case-sensitive. All built-in commands like print() must be lowercase."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "py1-pq1",
+      "prompt": "Write one Python line that prints your favorite food.",
+      "hint": "Use the lowercase print function with quotation marks around the food name.",
+      "answer": "print(\"Dosa\")  # Replace with any food you love!"
+    },
+    {
+      "id": "py1-pq2",
+      "prompt": "Create a variable called city storing 'Tokyo', then print it with an f-string.",
+      "hint": "Put city = \"Tokyo\" on line 1, and start your print quote with the letter f.",
+      "answer": "city = \"Tokyo\"\nprint(f\"I want to visit {city}.\")"
+    },
+    {
+      "id": "py1-pq3",
+      "prompt": "Which symbol starts a comment in Python?",
+      "hint": "It is the same symbol often called a hashtag.",
+      "answer": "The hash symbol (#) starts a single-line comment in Python."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "py1-q1",
+      "question": "Which function prints output on screen in Python?",
+      "options": ["console.log()", "print()", "echo()", "Print()"],
+      "correctIndex": 1,
+      "explanation": "Python uses lowercase print() to display text and values."
+    },
+    {
+      "id": "py1-q2",
+      "question": "What letter goes before quotes to embed {variables} in Python text?",
+      "options": ["v", "s", "f", "x"],
+      "correctIndex": 2,
+      "explanation": "An f-string (formatted string literal) puts f directly before the opening quote."
+    },
+    {
+      "id": "py1-q3",
+      "question": "What does print(4 + 3 * 2) display?",
+      "options": ["14", "10", "9", "24"],
+      "correctIndex": 1,
+      "explanation": "Python follows standard math order: multiplication happens first (3 * 2 = 6), then 4 + 6 = 10."
+    },
+    {
+      "id": "py1-q4",
+      "question": "Which symbol creates a comment in Python?",
+      "options": ["//", "<!--", "#", "/*"],
+      "correctIndex": 2,
+      "explanation": "Python ignores everything after # on that line."
+    },
+    {
+      "id": "py1-q5",
+      "question": "Why does Print(\"Hello\") fail in Python?",
+      "options": [
+        "Python requires semicolons",
+        "Python is case-sensitive so print must be lowercase",
+        "Double quotes are banned",
+        "Strings cannot contain capital letters"
+      ],
+      "correctIndex": 1,
+      "explanation": "Python treats Print and print as two completely different names."
+    }
+  ],
+  "starterCode": "# Real Python running in your browser via Pyodide!\nname = \"Aarav\"\ndays = 5\n\nprint(f\"Hello, {name}!\")\nprint(f\"You have practiced for {days} days in a row.\")\nprint(\"Next milestone:\", days + 2, \"days\")\n\n# Try adding a simple loop below:\nfor step in range(1, 4):\n    print(f\"Step {step}: Keep going!\")"
+}

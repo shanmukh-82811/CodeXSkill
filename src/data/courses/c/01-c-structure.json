@@ -1,0 +1,117 @@
+{
+  "id": "c-program-structure",
+  "courseId": "c",
+  "order": 1,
+  "title": "Your First C Program",
+  "shortTitle": "First C Program",
+  "duration": "7 min read",
+  "summary": "Understand headers, main(), printf(), and return 0 by walking through a classic beginner C program.",
+  "explanation": [
+    "C is one of the most influential programming languages ever created. Operating systems, game engines, and smart appliances run on C because it is fast and close to the hardware.",
+    "Unlike HTML or Python, a C program is compiled—translated into machine instructions—before running. Here on CodeXSkill, C lessons show the complete code alongside the verified sample output so you can study the syntax clearly.",
+    "Every C program starts executing inside the main() function and ends each statement with a semicolon (;)."
+  ],
+  "keyPoints": [
+    { "term": "#include <stdio.h>", "detail": "Loads standard input/output tools so you can use printf()." },
+    { "term": "int main()", "detail": "The starting point where every C program begins running." },
+    { "term": "printf()", "detail": "Prints formatted text to the terminal window. \\n moves to a new line." },
+    { "term": "return 0;", "detail": "Tells the computer the program finished cleanly with zero errors." }
+  ],
+  "analogy": {
+    "title": "A Stage Play Script",
+    "story": "In a stage play, the prop list at the top (#include <stdio.h>) makes sure the microphone is ready. The curtain rises at Scene 1 (int main()). The actor speaks their line (printf), and the stage manager marks the show complete (return 0;)."
+  },
+  "codeExample": {
+    "filename": "hello.c",
+    "language": "c",
+    "code": "// Load standard input/output library\n#include <stdio.h>\n\n// Execution always begins in main()\nint main(void) {\n    // Print two lines using \\n for a newline\n    printf(\"Hello from C!\\n\");\n    printf(\"Every statement ends with a semicolon.\\n\");\n\n    // Return 0 means success\n    return 0;\n}",
+    "lineNotes": [
+      { "lines": "Line 2", "note": "Gives your program access to printf() for printing text." },
+      { "lines": "Line 5", "note": "Defines main(), the entry point enclosed in curly braces { }." },
+      { "lines": "Lines 7–8", "note": "Prints text to stdout; \\n jumps down to the next line." },
+      { "lines": "Line 11", "note": "Signals clean program completion back to the operating system." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "When compiled (for example with gcc hello.c -o hello && ./hello), the terminal prints:",
+    "previewType": "c",
+    "previewText": "Hello from C!\nEvery statement ends with a semicolon."
+  },
+  "commonMistakes": [
+    {
+      "title": "Missing the semicolon at the end of printf",
+      "wrong": "printf(\"Hi\")\nreturn 0;",
+      "right": "printf(\"Hi\");\nreturn 0;",
+      "why": "In C, almost every single statement must end with a semicolon or the compiler stops with an error."
+    },
+    {
+      "title": "Forgetting #include <stdio.h>",
+      "wrong": "int main(void) {\n    printf(\"Hi\\n\");\n    return 0;\n}",
+      "right": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hi\\n\");\n    return 0;\n}",
+      "why": "Without stdio.h, C does not recognize what printf means."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "c1-pq1",
+      "prompt": "Which function serves as the starting point of every C program?",
+      "hint": "Its name describes the 'primary' part of the program and is followed by empty parentheses ().",
+      "answer": "main() (written as int main(void) or int main()) is where every C program begins running."
+    },
+    {
+      "id": "c1-pq2",
+      "prompt": "What does \\n do inside printf(\"Line 1\\nLine 2\");?",
+      "hint": "Think about what key you press on your keyboard to drop to the next line.",
+      "answer": "\\n is the newline escape character—it moves the cursor down to the start of the next line."
+    },
+    {
+      "id": "c1-pq3",
+      "prompt": "Why does main() usually end with return 0;?",
+      "hint": "Zero is a signal meaning 'no problems happened'.",
+      "answer": "return 0; reports to the operating system that the program finished successfully without errors."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "c1-q1",
+      "question": "Which header file provides the printf() function in C?",
+      "options": ["<math.h>", "<stdio.h>", "<web.h>", "<text.h>"],
+      "correctIndex": 1,
+      "explanation": "stdio.h stands for Standard Input/Output and defines printf()."
+    },
+    {
+      "id": "c1-q2",
+      "question": "Where does a C program always begin executing?",
+      "options": ["start()", "first()", "main()", "begin()"],
+      "correctIndex": 2,
+      "explanation": "Every standalone C program starts execution inside the main() function."
+    },
+    {
+      "id": "c1-q3",
+      "question": "Which symbol ends normal statements in C?",
+      "options": ["Colon (:)", "Semicolon (;)", "Hash (#)", "Dot (.)"],
+      "correctIndex": 1,
+      "explanation": "Statements such as printf() and return 0; must end with a semicolon."
+    },
+    {
+      "id": "c1-q4",
+      "question": "What does \\n inside printf() represent?",
+      "options": ["A number", "A new line break", "A tab space", "End of file"],
+      "correctIndex": 1,
+      "explanation": "\\n moves printed output to the next line."
+    },
+    {
+      "id": "c1-q5",
+      "question": "What does return 0; signal at the end of main()?",
+      "options": [
+        "The program crashed",
+        "The program printed zero characters",
+        "The program finished successfully",
+        "The program should run again"
+      ],
+      "correctIndex": 2,
+      "explanation": "By convention, returning 0 indicates clean, error-free execution."
+    }
+  ],
+  "starterCode": "// C programs are shown with verified sample output in CodeXSkill.\n#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello from C!\\n\");\n    printf(\"Every statement ends with a semicolon.\\n\");\n    return 0;\n}"
+}

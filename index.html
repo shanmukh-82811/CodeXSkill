@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeXSkill — Learn Coding One Clear Step at a Time</title>
+    <meta
+      name="description"
+      content="A beginner-friendly coding tutorial studio covering HTML, CSS, JavaScript, Python, and C with live code editors, quizzes, progress tracking, and a built-in AI doubt assistant."
+    />
+    <meta property="og:title" content="CodeXSkill — Learn Coding One Clear Step at a Time" />
+    <meta
+      property="og:description"
+      content="Read a simple lesson, try code right in your browser, test yourself with quizzes, and clear doubts with an AI tutor."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('codestep_theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-slate-900 antialiased dark:bg-[#0B1120] dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

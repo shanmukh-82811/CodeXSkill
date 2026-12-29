@@ -1,0 +1,129 @@
+{
+  "id": "html-headings-paragraphs",
+  "courseId": "html",
+  "order": 2,
+  "title": "Headings, Paragraphs & Formatting",
+  "shortTitle": "Headings & Text",
+  "duration": "7 min read",
+  "summary": "Organize articles cleanly using heading levels h1 through h6, paragraphs, bold emphasis, and line breaks.",
+  "explanation": [
+    "HTML gives you six heading sizes: <h1> is the biggest and most important main title, <h2> marks major sections, <h3> marks subsections, and so on down to <h6>.",
+    "Always pick headings by importance, not just font size. Using one <h1> for your main title and <h2> tags for sections helps both readers and screen readers scan your page effortlessly.",
+    "For regular body text, wrap each thought inside a <p> tag. Browsers automatically add gentle space between paragraphs. Inside a sentence, use <strong> for important bold text and <em> for italic emphasis."
+  ],
+  "keyPoints": [
+    {
+      "term": "<h1> to <h6>",
+      "detail": "Six ordered heading levels. Use <h1> once for the main page title."
+    },
+    {
+      "term": "<p>",
+      "detail": "Starts a clean paragraph with automatic breathing room above and below."
+    },
+    {
+      "term": "<strong> & <em>",
+      "detail": "<strong> highlights important words in bold; <em> adds subtle italic stress."
+    },
+    {
+      "term": "<br> & <hr>",
+      "detail": "Self-closing tags: <br> drops to the next line, and <hr> draws a thin divider line."
+    }
+  ],
+  "analogy": {
+    "title": "A Book Table of Contents",
+    "story": "Think of a textbook outline. The book title on the cover is <h1>. Each chapter title is <h2>. Smaller sub-topics inside a chapter are <h3>. The actual story sentences inside every section are <p> paragraphs. You wouldn't jump straight from the book cover to a tiny footnote—headings keep ideas neatly nested."
+  },
+  "codeExample": {
+    "filename": "article.html",
+    "language": "html",
+    "code": "<!-- Main page title -->\n<h1>Weekend Tea Guide</h1>\n\n<!-- First major section -->\n<h2>Green Tea</h2>\n<p>\n  Brew green tea in <strong>warm</strong> water, not boiling.\n  Let it steep for <em>about two minutes</em>.\n</p>\n\n<!-- Horizontal rule separates sections -->\n<hr>\n\n<h2>Quick Tip</h2>\n<p>Cover your cup while steeping.<br>Enjoy it fresh while warm.</p>",
+    "lineNotes": [
+      { "lines": "Line 2", "note": "<h1> announces the main topic of the entire guide." },
+      { "lines": "Lines 5–9", "note": "<h2> introduces a section, and <p> holds the advice with <strong> and <em> highlights." },
+      { "lines": "Line 12", "note": "<hr> inserts a subtle horizontal divider—no closing tag needed." },
+      { "lines": "Line 15", "note": "<br> moves 'Enjoy it fresh' onto a new line without starting a brand-new paragraph." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "A clear visual hierarchy appears: big title, medium section headers, readable paragraphs with bold and italic words, and a horizontal divider.",
+    "previewType": "html",
+    "sampleHtml": "<div style=\"font-family:sans-serif;color:#0f172a;line-height:1.5;\"><h1 style=\"margin:0 0 10px;font-size:24px;font-weight:700;\">Weekend Tea Guide</h1><h2 style=\"margin:0 0 4px;font-size:18px;font-weight:600;color:#0f766e;\">Green Tea</h2><p style=\"margin:0 0 10px;font-size:14px;color:#334155;\">Brew green tea in <strong>warm</strong> water, not boiling. Let it steep for <em>about two minutes</em>.</p><hr style=\"border:none;border-top:1px solid #cbd5e1;margin:10px 0;\"><h2 style=\"margin:0 0 4px;font-size:18px;font-weight:600;color:#0f766e;\">Quick Tip</h2><p style=\"margin:0;font-size:14px;color:#334155;\">Cover your cup while steeping.<br>Enjoy it fresh while warm.</p></div>"
+  },
+  "commonMistakes": [
+    {
+      "title": "Using headings just to make text bold",
+      "wrong": "<h3>Thank you for reading!</h3>",
+      "right": "<p><strong>Thank you for reading!</strong></p>",
+      "why": "Headings define page structure for accessibility and search engines. Use <strong> when you simply want emphasis inside a sentence."
+    },
+    {
+      "title": "Typing extra Enter keys expecting spacing",
+      "wrong": "<p>Line one\n\n\nLine two</p>",
+      "right": "<p>Line one</p>\n<p>Line two</p>",
+      "why": "HTML collapses extra spaces and blank lines into one space. Use separate <p> tags or <br> to create real line breaks."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "html2-pq1",
+      "prompt": "Which heading tag represents the smallest heading level in HTML?",
+      "hint": "HTML headings count from 1 down to a single-digit number. The bigger the number, the smaller the heading.",
+      "answer": "<h6> is the smallest heading level in HTML."
+    },
+    {
+      "id": "html2-pq2",
+      "prompt": "Write a paragraph where only the word 'practice' is bold.",
+      "hint": "Wrap the sentence in <p>...</p>, and wrap just the word 'practice' in <strong>...</strong>.",
+      "answer": "<p>Daily <strong>practice</strong> makes coding easy.</p>"
+    },
+    {
+      "id": "html2-pq3",
+      "prompt": "Why do <br> and <hr> not need closing tags?",
+      "hint": "Do they wrap around any words or content inside them?",
+      "answer": "They are empty (void) elements—they represent a single break or line rather than wrapping text, so they do not need closing tags."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "html2-q1",
+      "question": "How many heading levels are built into HTML?",
+      "options": ["3 (h1 to h3)", "5 (h1 to h5)", "6 (h1 to h6)", "10 (h1 to h10)"],
+      "correctIndex": 2,
+      "explanation": "HTML provides six heading levels: <h1> (most important) through <h6> (least important)."
+    },
+    {
+      "id": "html2-q2",
+      "question": "What happens if you press Enter five times inside a single <p> tag?",
+      "options": [
+        "Five blank lines appear on the webpage",
+        "The browser collapses them into a single space",
+        "The browser shows an error message",
+        "The paragraph turns into a heading"
+      ],
+      "correctIndex": 1,
+      "explanation": "HTML ignores extra whitespace and line breaks inside source code. Use separate <p> tags or <br> for visible breaks."
+    },
+    {
+      "id": "html2-q3",
+      "question": "Which tag draws a thin horizontal divider line across the page?",
+      "options": ["<line>", "<hr>", "<br>", "<split>"],
+      "correctIndex": 1,
+      "explanation": "<hr> stands for 'horizontal rule' and creates a thematic break line between sections."
+    },
+    {
+      "id": "html2-q4",
+      "question": "Which tag adds italic emphasis to a word?",
+      "options": ["<it>", "<em>", "<bold>", "<mark-down>"],
+      "correctIndex": 1,
+      "explanation": "<em> stands for 'emphasis' and browsers display its text in italics by default."
+    },
+    {
+      "id": "html2-q5",
+      "question": "Which heading should you use for a sub-topic directly inside an <h2> section?",
+      "options": ["<h1>", "<h3>", "<h6>", "<p>"],
+      "correctIndex": 1,
+      "explanation": "Following heading levels in order (h1 -> h2 -> h3) keeps your page easy to read and accessible."
+    }
+  ],
+  "starterCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <style>\n      body { font-family: system-ui, sans-serif; padding: 24px; color: #0f172a; line-height: 1.6; }\n      h2 { color: #0f766e; }\n      hr { border: none; border-top: 1px solid #cbd5e1; margin: 18px 0; }\n    </style>\n  </head>\n  <body>\n    <h1>Weekend Tea Guide</h1>\n    <h2>Green Tea</h2>\n    <p>\n      Brew green tea in <strong>warm</strong> water, not boiling.\n      Let it steep for <em>about two minutes</em>.\n    </p>\n    <hr>\n    <h2>Quick Tip</h2>\n    <p>Cover your cup while steeping.<br>Enjoy it fresh while warm.</p>\n  </body>\n</html>"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "html-introduction",
+  "courseId": "html",
+  "order": 1,
+  "title": "What is HTML & Your First Page",
+  "shortTitle": "First HTML Page",
+  "duration": "6 min read",
+  "summary": "Meet HTML tags and write a complete webpage that displays a title and a welcome message.",
+  "explanation": [
+    "HTML stands for HyperText Markup Language. It is the standard language web browsers read to know what content belongs on a page—like titles, paragraphs, buttons, and pictures.",
+    "HTML works using tags: small labels wrapped inside angle brackets like <p> and </p>. Most tags come in pairs—an opening tag to start a piece of content and a closing tag with a forward slash to end it.",
+    "Every full HTML page has two main sections inside the <html> tag: the <head> (behind-the-scenes details like the browser tab title) and the <body> (everything a visitor actually sees on screen)."
+  ],
+  "keyPoints": [
+    {
+      "term": "<!DOCTYPE html>",
+      "detail": "Tells the browser you are using modern HTML (HTML5)."
+    },
+    {
+      "term": "<head>",
+      "detail": "Stores hidden page information such as the tab title inside <title>."
+    },
+    {
+      "term": "<body>",
+      "detail": "Holds all visible text, images, and links shown inside the browser window."
+    },
+    {
+      "term": "Element",
+      "detail": "An opening tag, its content, and its closing tag together—for example <p>Hello!</p>."
+    }
+  ],
+  "analogy": {
+    "title": "A Printed Newspaper Page",
+    "story": "Think of HTML like the blueprint of a newspaper. Before anyone picks colors or fancy fonts, the editor labels each part: 'This is the main headline,' 'This is a story paragraph,' and 'This is a photo caption.' HTML puts those exact labels on your webpage so the browser knows how to organize it."
+  },
+  "codeExample": {
+    "filename": "index.html",
+    "language": "html",
+    "code": "<!DOCTYPE html>\n<!-- Tells the browser to use modern HTML5 -->\n<html lang=\"en\">\n  <head>\n    <!-- Sets the text shown on the browser tab -->\n    <title>My First Page</title>\n  </head>\n  <body>\n    <!-- Main heading visible on the page -->\n    <h1>Hello, world!</h1>\n    <!-- A simple paragraph of text -->\n    <p>I just built my very first webpage using HTML.</p>\n  </body>\n</html>",
+    "lineNotes": [
+      { "lines": "Line 1", "note": "Declares modern HTML5 so every browser displays your page properly." },
+      { "lines": "Line 3", "note": "The root wrapper that holds the entire page, with English set as the language." },
+      { "lines": "Lines 4–7", "note": "The head section sets the tab title to 'My First Page'. It does not appear inside the page body." },
+      { "lines": "Lines 8–13", "note": "The body holds the visible headline (<h1>) and welcoming sentence (<p>)." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "The browser shows a large bold heading followed by a regular sentence underneath.",
+    "previewType": "html",
+    "sampleHtml": "<h1 style=\"margin:0 0 8px;font-size:28px;font-weight:700;color:#0f172a;font-family:sans-serif;\">Hello, world!</h1><p style=\"margin:0;font-size:15px;color:#334155;font-family:sans-serif;\">I just built my very first webpage using HTML.</p>"
+  },
+  "commonMistakes": [
+    {
+      "title": "Forgetting the closing slash",
+      "wrong": "<p>Welcome to my site<p>",
+      "right": "<p>Welcome to my site</p>",
+      "why": "Without the forward slash (/) in the closing tag, the browser thinks you are opening a second paragraph instead of ending the first."
+    },
+    {
+      "title": "Putting visible text inside <head>",
+      "wrong": "<head>\n  <h1>Hello!</h1>\n</head>",
+      "right": "<body>\n  <h1>Hello!</h1>\n</body>",
+      "why": "The <head> is only for metadata like <title>. Visible elements belong inside <body>."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "html1-pq1",
+      "prompt": "Which tag wraps everything that a visitor can actually see on your webpage?",
+      "hint": "Think of a human analogy: the part behind the scenes is the head, and the visible part has the opposite everyday word.",
+      "answer": "The <body> ... </body> tag wraps all visible content on a webpage.",
+      "starterCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>Practice</title>\n  </head>\n  <body>\n    <h1>Edit me!</h1>\n  </body>\n</html>"
+    },
+    {
+      "id": "html1-pq2",
+      "prompt": "Write a single HTML line that displays the paragraph: Coding feels simple today.",
+      "hint": "Start with the opening paragraph tag <p>, write the sentence, and close it using a forward slash.",
+      "answer": "<p>Coding feels simple today.</p>"
+    },
+    {
+      "id": "html1-pq3",
+      "prompt": "Spot the mistake in this snippet: <title>My Notes<title>",
+      "hint": "Look carefully at the second tag on the right side. Is a special symbol missing?",
+      "answer": "The closing tag is missing its forward slash. It should be: <title>My Notes</title>."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "html1-q1",
+      "question": "What is the main job of HTML on a website?",
+      "options": [
+        "Giving a webpage its structure and content",
+        "Saving passwords in a remote database",
+        "Making animations run at 60 frames per second",
+        "Checking your Wi-Fi speed automatically"
+      ],
+      "correctIndex": 0,
+      "explanation": "HTML organizes what is on the page (headings, text, links, images). CSS handles colors and layout, and JavaScript handles interactivity."
+    },
+    {
+      "id": "html1-q2",
+      "question": "Which line should appear at the very top of a modern HTML file?",
+      "options": [
+        "<start html>",
+        "<!DOCTYPE html>",
+        "<body main>",
+        "<page version=\"5\">"
+      ],
+      "correctIndex": 1,
+      "explanation": "<!DOCTYPE html> tells web browsers to read the file using modern HTML5 standards."
+    },
+    {
+      "id": "html1-q3",
+      "question": "Where does the <title> tag belong?",
+      "options": [
+        "Inside the <body> section",
+        "Inside a <p> paragraph tag",
+        "Inside the <head> section",
+        "After the closing </html> tag"
+      ],
+      "correctIndex": 2,
+      "explanation": "<title> sets the browser tab label, which is behind-the-scenes page info, so it lives inside <head>."
+    },
+    {
+      "id": "html1-q4",
+      "question": "Which of these is a properly closed HTML element?",
+      "options": [
+        "<h1>Welcome<h1>",
+        "<h1>Welcome</h1>",
+        "<h1/>Welcome</h1>",
+        "<h1>Welcome</>"
+      ],
+      "correctIndex": 1,
+      "explanation": "A standard element uses an opening tag (<h1>), content, and a matching closing tag with a slash (</h1>)."
+    },
+    {
+      "id": "html1-q5",
+      "question": "Which text creates a comment that browsers ignore?",
+      "options": [
+        "// This is a comment",
+        "/* This is a comment */",
+        "<!-- This is a comment -->",
+        "# This is a comment"
+      ],
+      "correctIndex": 2,
+      "explanation": "HTML comments start with <!-- and end with -->. They help humans read code without showing up on screen."
+    }
+  ],
+  "starterCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <title>My First Page</title>\n    <style>\n      body { font-family: system-ui, sans-serif; padding: 24px; color: #0f172a; }\n      h1 { color: #0f766e; margin-top: 0; }\n    </style>\n  </head>\n  <body>\n    <!-- Try changing the heading and paragraph below! -->\n    <h1>Hello, world!</h1>\n    <p>I just built my very first webpage using HTML.</p>\n    <p>Edit this text and press Run to see it update.</p>\n  </body>\n</html>"
+}

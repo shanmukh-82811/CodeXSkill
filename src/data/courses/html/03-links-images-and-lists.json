@@ -1,0 +1,129 @@
+{
+  "id": "html-links-images-lists",
+  "courseId": "html",
+  "order": 3,
+  "title": "Links, Images & Lists",
+  "shortTitle": "Links, Images & Lists",
+  "duration": "8 min read",
+  "summary": "Connect pages with clickable links, show pictures with helpful alt text, and organize items with bullet and numbered lists.",
+  "explanation": [
+    "Links turn separate pages into the World Wide Web. The <a> (anchor) tag uses an href attribute to tell the browser where to go when clicked.",
+    "Images use the self-closing <img> tag with two essential attributes: src (where the picture lives) and alt (a short description shown if the picture cannot load and read aloud by screen readers).",
+    "When listing items, pick <ul> for bullet points (order does not matter, like a grocery list) or <ol> for numbered steps (order matters, like a recipe). Every individual item inside either list uses <li>."
+  ],
+  "keyPoints": [
+    {
+      "term": "<a href=\"...\">",
+      "detail": "Creates a clickable link. Attributes like href live inside the opening tag."
+    },
+    {
+      "term": "alt text on <img>",
+      "detail": "Describes an image clearly for visually impaired readers and broken-link fallbacks."
+    },
+    {
+      "term": "<ul> vs <ol>",
+      "detail": "<ul> creates bullet points; <ol> creates numbered lists."
+    },
+    {
+      "term": "<li>",
+      "detail": "Stands for 'list item' and goes inside <ul> or <ol>."
+    }
+  ],
+  "analogy": {
+    "title": "Signposts, Postcards & Checklists",
+    "story": "Imagine traveling with a guidebook. An <a> link is a street signpost pointing you to the next spot. An <img> is a postcard with a short note written on the back (the alt text) in case the photo fades. And a list is your travel checklist—bullet points for things to pack (<ul>), numbered steps for catching the train (<ol>)."
+  },
+  "codeExample": {
+    "filename": "recipe.html",
+    "language": "html",
+    "code": "<h2>Simple Fruit Bowl</h2>\n\n<!-- Unordered (bullet) list for ingredients -->\n<h3>Ingredients</h3>\n<ul>\n  <li>1 sliced apple</li>\n  <li>1 handful of berries</li>\n  <li>2 spoons of yogurt</li>\n</ul>\n\n<!-- Ordered (numbered) list for steps -->\n<h3>Steps</h3>\n<ol>\n  <li>Wash all fruit carefully.</li>\n  <li>Combine in a bowl and top with yogurt.</li>\n</ol>\n\n<!-- Clickable link with href attribute -->\n<p>\n  More ideas at\n  <a href=\"https://developer.mozilla.org\">MDN Web Docs</a>.\n</p>\n\n<!-- Image with src and alt description -->\n<img src=\"fruit.jpg\" alt=\"Fresh bowl of sliced apples and berries\">",
+    "lineNotes": [
+      { "lines": "Lines 5–9", "note": "<ul> builds a bullet list; each bullet is wrapped in <li>." },
+      { "lines": "Lines 13–16", "note": "<ol> builds a numbered list automatically—no need to type 1. or 2." },
+      { "lines": "Line 21", "note": "The text between <a> and </a> is what users click; href holds the destination URL." },
+      { "lines": "Line 25", "note": "<img> needs no closing tag. Always include a helpful alt attribute." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "Bullets for ingredients, automatic numbers for steps, and an underlined clickable link.",
+    "previewType": "html",
+    "sampleHtml": "<div style=\"font-family:sans-serif;color:#0f172a;font-size:14px;line-height:1.5;\"><h2 style=\"margin:0 0 8px;font-size:19px;\">Simple Fruit Bowl</h2><h3 style=\"margin:8px 0 4px;font-size:15px;color:#0f766e;\">Ingredients</h3><ul style=\"margin:0 0 10px;padding-left:20px;\"><li>1 sliced apple</li><li>1 handful of berries</li><li>2 spoons of yogurt</li></ul><h3 style=\"margin:8px 0 4px;font-size:15px;color:#0f766e;\">Steps</h3><ol style=\"margin:0 0 10px;padding-left:20px;\"><li>Wash all fruit carefully.</li><li>Combine in a bowl and top with yogurt.</li></ol><p style=\"margin:0;\">More ideas at <a href=\"#\" onclick=\"return false;\" style=\"color:#0f766e;text-decoration:underline;\">MDN Web Docs</a>.</p></div>"
+  },
+  "commonMistakes": [
+    {
+      "title": "Forgetting quotes around attribute values",
+      "wrong": "<a href=https://example.com>Visit</a>",
+      "right": "<a href=\"https://example.com\">Visit</a>",
+      "why": "Always wrap attribute values in double quotes so spaces or symbols never confuse the browser."
+    },
+    {
+      "title": "Skipping the alt attribute on images",
+      "wrong": "<img src=\"cat.jpg\">",
+      "right": "<img src=\"cat.jpg\" alt=\"Orange cat sleeping on a sofa\">",
+      "why": "Without alt text, screen reader users and visitors with slow connections miss out on what the image shows."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "html3-pq1",
+      "prompt": "Which list tag should you choose for step-by-step baking instructions?",
+      "hint": "Does the order of steps matter when baking a cake? Choose the tag whose name starts with 'ordered'.",
+      "answer": "Use <ol> (ordered list) with <li> elements inside for numbered steps."
+    },
+    {
+      "id": "html3-pq2",
+      "prompt": "Write an HTML link with the clickable text 'Read more' pointing to https://example.com",
+      "hint": "Use the <a> tag and put the web address inside href=\"...\".",
+      "answer": "<a href=\"https://example.com\">Read more</a>"
+    },
+    {
+      "id": "html3-pq3",
+      "prompt": "Name two attributes every normal <img> tag should include.",
+      "hint": "One tells the browser where the image file is located; the other describes the image in words.",
+      "answer": "src (the image source/path) and alt (the text description)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "html3-q1",
+      "question": "Which attribute sets the destination address of an <a> link?",
+      "options": ["src", "href", "link", "to"],
+      "correctIndex": 1,
+      "explanation": "href stands for 'hypertext reference' and tells the browser which URL to open."
+    },
+    {
+      "id": "html3-q2",
+      "question": "What does <ul> stand for?",
+      "options": ["Universal link", "Underlined line", "Unordered list", "User layout"],
+      "correctIndex": 2,
+      "explanation": "<ul> creates an unordered (bulleted) list when item order doesn't matter."
+    },
+    {
+      "id": "html3-q3",
+      "question": "Which tag wraps each individual item inside both <ul> and <ol>?",
+      "options": ["<item>", "<li>", "<row>", "<bullet>"],
+      "correctIndex": 1,
+      "explanation": "<li> stands for 'list item' and works inside both bulleted and numbered lists."
+    },
+    {
+      "id": "html3-q4",
+      "question": "Why is the alt attribute important on an <img> tag?",
+      "options": [
+        "It speeds up your Wi-Fi download",
+        "It automatically resizes the photo",
+        "It describes the image for screen readers and if the image fails to load",
+        "It turns the picture into a clickable link"
+      ],
+      "correctIndex": 2,
+      "explanation": "alt provides accessible text descriptions for visitors using screen readers or when an image cannot load."
+    },
+    {
+      "id": "html3-q5",
+      "question": "Which HTML tag needs NO closing tag?",
+      "options": ["<a>", "<ul>", "<li>", "<img>"],
+      "correctIndex": 3,
+      "explanation": "<img> is a void (self-closing) element because it embeds an image using attributes instead of wrapping text."
+    }
+  ],
+  "starterCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <style>\n      body { font-family: system-ui, sans-serif; padding: 24px; color: #0f172a; line-height: 1.6; }\n      h3 { color: #0f766e; margin-bottom: 6px; }\n      a { color: #0f766e; font-weight: 600; }\n    </style>\n  </head>\n  <body>\n    <h2>Simple Fruit Bowl</h2>\n    <h3>Ingredients</h3>\n    <ul>\n      <li>1 sliced apple</li>\n      <li>1 handful of berries</li>\n      <li>2 spoons of yogurt</li>\n    </ul>\n    <h3>Steps</h3>\n    <ol>\n      <li>Wash all fruit carefully.</li>\n      <li>Combine in a bowl and top with yogurt.</li>\n    </ol>\n    <p>Try adding a third step or another ingredient above!</p>\n    <p>Read more at <a href=\"https://developer.mozilla.org\" target=\"_blank\" rel=\"noreferrer\">MDN Web Docs</a>.</p>\n  </body>\n</html>"
+}

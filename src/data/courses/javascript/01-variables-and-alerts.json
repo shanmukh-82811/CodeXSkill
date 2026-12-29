@@ -1,0 +1,111 @@
+{
+  "id": "js-variables-output",
+  "courseId": "javascript",
+  "order": 1,
+  "title": "Variables, Output & Interactivity",
+  "shortTitle": "Variables & Output",
+  "duration": "7 min read",
+  "summary": "Store values in named boxes called variables, print messages with console.log, and make buttons respond.",
+  "explanation": [
+    "JavaScript brings webpages to life. It lets your site remember information, perform calculations, and react when a visitor clicks a button.",
+    "A variable is a labeled box that holds a value—like a user's name or a score. In modern JavaScript, use const for values that stay the same and let for values that change.",
+    "To inspect what your code is doing, use console.log(...) to print a message to the console output panel."
+  ],
+  "keyPoints": [
+    { "term": "const", "detail": "Creates a variable whose value cannot be reassigned later." },
+    { "term": "let", "detail": "Creates a variable you plan to update, such as a counter or score." },
+    { "term": "console.log()", "detail": "Prints text or numbers so you can check your code step by step." },
+    { "term": "Template string", "detail": "Backticks (`Hello ${name}`) let you drop variables straight into text." }
+  ],
+  "analogy": {
+    "title": "Labeled Storage Jars",
+    "story": "Think of a variable like a kitchen jar with a sticky label on the front. If the jar is labeled 'name' and holds 'Maya', any time your recipe asks for 'name', the kitchen grabs 'Maya'. With let you can refill the jar later; with const the lid stays sealed."
+  },
+  "codeExample": {
+    "filename": "greet.js",
+    "language": "javascript",
+    "code": "// Store values that won't change with const\nconst studentName = \"Maya\";\n\n// Store a value that may change with let\nlet lessonsDone = 2;\nlessonsDone = lessonsDone + 1;\n\n// Print a friendly message using backticks\nconsole.log(`Welcome, ${studentName}!`);\nconsole.log(\"Lessons completed:\", lessonsDone);",
+    "lineNotes": [
+      { "lines": "Line 2", "note": "Saves the text 'Maya' inside a constant variable named studentName." },
+      { "lines": "Lines 5–6", "note": "Creates lessonsDone starting at 2, then adds 1 so it becomes 3." },
+      { "lines": "Lines 9–10", "note": "Logs both messages clearly to the output console." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "The console prints two lines: a greeting with the student's name and the updated lesson count.",
+    "previewType": "javascript",
+    "previewText": "Welcome, Maya!\nLessons completed: 3"
+  },
+  "commonMistakes": [
+    {
+      "title": "Using regular quotes instead of backticks",
+      "wrong": "console.log(\"Hello ${name}\");",
+      "right": "console.log(`Hello ${name}`);",
+      "why": "Only backticks (`) substitute ${...} variables. Double or single quotes print the literal characters."
+    },
+    {
+      "title": "Trying to reassign a const variable",
+      "wrong": "const score = 0;\nscore = 1;",
+      "right": "let score = 0;\nscore = 1;",
+      "why": "Use let whenever a variable needs to change value later."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "js1-pq1",
+      "prompt": "Should you use const or let for a game score that increases every second?",
+      "hint": "Does the value stay fixed or change over time?",
+      "answer": "Use let because the score changes as the game progresses."
+    },
+    {
+      "id": "js1-pq2",
+      "prompt": "Write one line that prints 'Learning JS!' to the console.",
+      "hint": "Use console.log(...) with quotes around the text.",
+      "answer": "console.log(\"Learning JS!\");"
+    },
+    {
+      "id": "js1-pq3",
+      "prompt": "Why does console.log(\"Hi ${user}\") print literally Hi ${user}?",
+      "hint": "Check the type of quotation marks surrounding the message.",
+      "answer": "Double quotes do not evaluate ${...}. Replace them with backticks (`Hi ${user}`)."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "js1-q1",
+      "question": "Which keyword creates a variable that can be updated later?",
+      "options": ["const", "let", "fixed", "static"],
+      "correctIndex": 1,
+      "explanation": "let allows reassigning a new value later, whereas const prevents reassignment."
+    },
+    {
+      "id": "js1-q2",
+      "question": "Which function prints messages to the developer output console?",
+      "options": ["print.text()", "show()", "console.log()", "echo()"],
+      "correctIndex": 2,
+      "explanation": "console.log() is the standard way to print debugging output in JavaScript."
+    },
+    {
+      "id": "js1-q3",
+      "question": "Which quotes let you place ${variable} directly inside text?",
+      "options": ["Single quotes ' '", "Double quotes \" \"", "Backticks ` `", "Parentheses ( )"],
+      "correctIndex": 2,
+      "explanation": "Template literals use backticks (`) to insert variables with ${...}."
+    },
+    {
+      "id": "js1-q4",
+      "question": "What does let x = 5; x = x + 2; leave stored in x?",
+      "options": ["5", "2", "7", "52"],
+      "correctIndex": 2,
+      "explanation": "JavaScript adds 5 + 2 and stores the new result (7) back into x."
+    },
+    {
+      "id": "js1-q5",
+      "question": "Which symbol starts a single-line comment in JavaScript?",
+      "options": ["<!--", "//", "#", "::"],
+      "correctIndex": 1,
+      "explanation": "Double forward slashes (//) mark the rest of that line as a human-readable comment."
+    }
+  ],
+  "starterCode": "// Edit the values below and click Run to see console output!\nconst studentName = \"Maya\";\nlet lessonsDone = 2;\nlessonsDone = lessonsDone + 1;\n\nconsole.log(`Welcome, ${studentName}!`);\nconsole.log(\"Lessons completed:\", lessonsDone);\n\n// Try adding your own calculation:\nconst minutesPerLesson = 7;\nconsole.log(\"Total minutes studied:\", lessonsDone * minutesPerLesson);"
+}

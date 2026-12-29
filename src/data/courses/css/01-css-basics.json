@@ -1,0 +1,111 @@
+{
+  "id": "css-basics",
+  "courseId": "css",
+  "order": 1,
+  "title": "Styling Your First Page with CSS",
+  "shortTitle": "CSS Basics",
+  "duration": "7 min read",
+  "summary": "Change colors, fonts, spacing, and borders using simple CSS rules attached to your HTML elements.",
+  "explanation": [
+    "CSS stands for Cascading Style Sheets. While HTML decides what content is on the page, CSS decides how it looks—its colors, font sizes, spacing, alignment, and borders.",
+    "Every CSS rule has three parts: a selector (which HTML tag to style), a property (what you want to change, like color), and a value (the choice you pick, like teal).",
+    "You can place quick CSS inside a <style> tag in your page's <head> section so you can experiment immediately."
+  ],
+  "keyPoints": [
+    { "term": "Selector", "detail": "Names the HTML element to style, such as h1, p, or .card." },
+    { "term": "Property : Value", "detail": "Inside curly braces { }, write property: value; ending with a semicolon." },
+    { "term": "padding vs margin", "detail": "padding adds breathing room inside a border; margin pushes space outside." },
+    { "term": "color & background-color", "detail": "color changes text; background-color fills the box behind it." }
+  ],
+  "analogy": {
+    "title": "Decorating a Finished Room",
+    "story": "If HTML is the walls, doors, and windows of a house, CSS is the paint, furniture, lighting, and spacing between chairs. You can repaint the room completely with CSS without ever knocking down a single HTML wall."
+  },
+  "codeExample": {
+    "filename": "styled-card.html",
+    "language": "css",
+    "code": "/* Select every element with class=\"card\" */\n.card {\n  background-color: #f0fdfa;\n  border: 1px solid #99f6e4;\n  border-radius: 10px;\n  padding: 20px;\n  font-family: sans-serif;\n}\n\n/* Style the heading inside the page */\nh1 {\n  color: #0f766e;\n  margin-top: 0;\n}",
+    "lineNotes": [
+      { "lines": "Line 2", "note": "The dot (.) targets any HTML tag with class=\"card\"." },
+      { "lines": "Lines 3–6", "note": "Adds a soft teal background, crisp border, rounded corners, and inner padding." },
+      { "lines": "Lines 11–14", "note": "Colors the <h1> text deep teal and removes extra default top gap." }
+    ]
+  },
+  "expectedOutput": {
+    "description": "A clean, gently rounded card appears with teal heading text and comfortable spacing.",
+    "previewType": "css",
+    "sampleHtml": "<div style=\"background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:18px;font-family:sans-serif;\"><h1 style=\"color:#0f766e;margin:0 0 6px;font-size:20px;\">Hello CSS</h1><p style=\"color:#334155;margin:0;font-size:14px;\">Spacing and color make pages easy to read.</p></div>"
+  },
+  "commonMistakes": [
+    {
+      "title": "Forgetting the semicolon at the end",
+      "wrong": "h1 {\n  color: teal\n  font-size: 28px;\n}",
+      "right": "h1 {\n  color: teal;\n  font-size: 28px;\n}",
+      "why": "Without a semicolon, CSS merges two lines together and ignores both styles."
+    },
+    {
+      "title": "Confusing padding with margin",
+      "wrong": "Using margin to keep text away from a card border",
+      "right": "Use padding for space inside the border; margin for space outside.",
+      "why": "Margin pushes neighboring boxes away, while padding cushions the text inside its own box."
+    }
+  ],
+  "practiceQuestions": [
+    {
+      "id": "css1-pq1",
+      "prompt": "Which CSS property changes the color of the text itself?",
+      "hint": "It is a single simple word—not 'text-color' or 'font-color'.",
+      "answer": "The color property changes text color (for example: color: #0f766e;)."
+    },
+    {
+      "id": "css1-pq2",
+      "prompt": "Write a CSS rule that gives every <p> element a font-size of 18px.",
+      "hint": "Start with p { ... } and remember the colon and semicolon.",
+      "answer": "p {\n  font-size: 18px;\n}"
+    },
+    {
+      "id": "css1-pq3",
+      "prompt": "Should you use padding or margin to push a card away from another card below it?",
+      "hint": "Think about whether the space belongs inside the box or outside its border.",
+      "answer": "Use margin (specifically margin-bottom) because it creates space outside the box border."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "css1-q1",
+      "question": "What does CSS primarily control on a webpage?",
+      "options": ["Database storage", "Visual styling and layout", "Server security", "File downloads"],
+      "correctIndex": 1,
+      "explanation": "CSS controls colors, fonts, spacing, borders, and responsive layout."
+    },
+    {
+      "id": "css1-q2",
+      "question": "Which symbol ends each CSS declaration inside curly braces?",
+      "options": ["Period (.)", "Comma (,)", "Semicolon (;)", "Slash (/)"],
+      "correctIndex": 2,
+      "explanation": "Each property: value pair ends with a semicolon so the browser knows where the next rule begins."
+    },
+    {
+      "id": "css1-q3",
+      "question": "Which selector targets an HTML element with class=\"note\"?",
+      "options": ["#note", ".note", "note()", "<note>"],
+      "correctIndex": 1,
+      "explanation": "Class selectors always start with a dot (.). Hash (#) is for IDs."
+    },
+    {
+      "id": "css1-q4",
+      "question": "Which property adds breathing room INSIDE a box's border?",
+      "options": ["margin", "padding", "gap-out", "float"],
+      "correctIndex": 1,
+      "explanation": "padding adds space between the content and the element's border."
+    },
+    {
+      "id": "css1-q5",
+      "question": "Which comment style is valid inside CSS?",
+      "options": ["<!-- comment -->", "// comment", "/* comment */", "# comment"],
+      "correctIndex": 2,
+      "explanation": "CSS comments open with /* and close with */."
+    }
+  ],
+  "starterCode": "<!DOCTYPE html>\n<html>\n  <head>\n    <style>\n      body {\n        font-family: system-ui, sans-serif;\n        background: #f8fafc;\n        padding: 24px;\n      }\n      /* Try changing the colors, padding, or border-radius! */\n      .card {\n        background-color: #f0fdfa;\n        border: 1px solid #99f6e4;\n        border-radius: 12px;\n        padding: 24px;\n        max-width: 360px;\n      }\n      h1 {\n        color: #0f766e;\n        margin: 0 0 8px;\n        font-size: 24px;\n      }\n      p {\n        color: #334155;\n        margin: 0;\n        line-height: 1.5;\n      }\n    </style>\n  </head>\n  <body>\n    <div class=\"card\">\n      <h1>Hello CSS!</h1>\n      <p>Edit the background color or border radius on the left, then click Run.</p>\n    </div>\n  </body>\n</html>"
+}

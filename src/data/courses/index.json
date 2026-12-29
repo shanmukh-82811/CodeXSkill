@@ -1,0 +1,67 @@
+[
+  {
+    "id": "html",
+    "title": "HTML",
+    "shortTitle": "HTML",
+    "tagline": "Build the skeleton of every website",
+    "description": "Learn how headings, paragraphs, links, images, and lists give every webpage clear structure.",
+    "level": "Absolute Beginner",
+    "runnerMode": "iframe",
+    "runnerLabel": "Live browser preview",
+    "image": "/src/assets/images/course_html_visual_1798555877686.jpg",
+    "accentClass": "text-teal-700 dark:text-teal-300",
+    "fileExtension": ".html"
+  },
+  {
+    "id": "css",
+    "title": "CSS",
+    "shortTitle": "CSS",
+    "tagline": "Style colors, fonts, and clean layouts",
+    "description": "Turn plain text pages into calm, readable designs with spacing, color palettes, and responsive grids.",
+    "level": "Beginner",
+    "runnerMode": "iframe",
+    "runnerLabel": "Live browser preview",
+    "image": "/src/assets/images/course_css_visual_1798555878363.jpg",
+    "accentClass": "text-sky-700 dark:text-sky-300",
+    "fileExtension": ".html"
+  },
+  {
+    "id": "javascript",
+    "title": "JavaScript",
+    "shortTitle": "JavaScript",
+    "tagline": "Add buttons, logic, and live reactions",
+    "description": "Understand variables, events, and simple functions so your pages respond when visitors click or type.",
+    "level": "Beginner",
+    "runnerMode": "iframe",
+    "runnerLabel": "Live browser & console",
+    "image": "/src/assets/images/course_js_visual_1798555878547.jpg",
+    "accentClass": "text-amber-700 dark:text-amber-300",
+    "fileExtension": ".js"
+  },
+  {
+    "id": "python",
+    "title": "Python",
+    "shortTitle": "Python",
+    "tagline": "Write clear code that reads like English",
+    "description": "Practice variables, printing, and simple decisions directly in your browser using Python.",
+    "level": "Absolute Beginner",
+    "runnerMode": "pyodide",
+    "runnerLabel": "Runs in browser (Pyodide)",
+    "image": "/src/assets/images/course_python_visual_1798555881085.jpg",
+    "accentClass": "text-emerald-700 dark:text-emerald-300",
+    "fileExtension": ".py"
+  },
+  {
+    "id": "c",
+    "title": "C Programming",
+    "shortTitle": "C",
+    "tagline": "See how computers run fast, direct code",
+    "description": "Explore the structure of a C program, printing text, and reading expected output step by step.",
+    "level": "Foundation",
+    "runnerMode": "static",
+    "runnerLabel": "Sample output preview",
+    "image": "/src/assets/images/course_c_visual_1798555880690.jpg",
+    "accentClass": "text-slate-700 dark:text-slate-300",
+    "fileExtension": ".c"
+  }
+]

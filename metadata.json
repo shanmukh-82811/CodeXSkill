@@ -1,0 +1,6 @@
+{
+  "name": "CodeStep",
+  "description": "A beginner-friendly coding tutorial studio covering HTML, CSS, JavaScript, Python, and C with live code editors, quizzes, progress tracking, and a built-in AI doubt assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
